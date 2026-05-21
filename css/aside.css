@@ -1,0 +1,80 @@
+aside {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 196px;
+  background-color: #000000;
+  padding: 24px;
+}
+
+aside .logo img {
+  width: 150px;
+}
+
+
+aside nav ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+aside nav ul li {
+  padding: 10px 0px;
+}
+
+aside nav ul li a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+
+}
+
+aside nav ul li a:hover, 
+aside nav ul li a:active,
+aside nav ul li a:focus {
+  color: #ffffff;
+}
+
+aside nav ul li a:hover .fa, 
+aside nav ul li a:active .fa,
+aside nav ul li a:focus .fa {
+  color: #b3b3b3;
+}
+
+aside nav ul li .fa{
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+aside nav ul li a:hover .fa:hover, 
+aside nav ul li a:active .fa:active,
+aside nav ul li a:focus .fa:focus {
+  color: #ffffff;
+}
+
+aside .politicas {
+  position: absolute;
+  bottom: 100px;
+}
+
+aside .politicas ul {
+  list-style: none;
+}
+
+aside .politicas ul li {
+  padding-bottom: 5px;
+}
+
+aside .politicas ul li a {
+  color: #b3b3b3;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 10px;
+}
+
+aside .politicas ul li a:hover,
+aside .politicas ul li a:active,
+aside .politicas ul li a:focus {
+  text-decoration: underline;
+}
